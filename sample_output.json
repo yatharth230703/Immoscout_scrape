@@ -1,0 +1,126 @@
+{
+  "metadata": {
+    "generated_at": "2025-08-01 13:00:00",
+    "total_properties": 20,
+    "platform": "ImmoScout24",
+    "locations": ["münchen_general", "hamburg_general"],
+    "success_rate": "100%",
+    "methods_used": ["selenium_2captcha", "requests_2captcha"],
+    "captchas_solved": 5,
+    "challenge_completed": true
+  },
+  "properties": [
+    {
+      "id": "immoscout24_12345",
+      "platform": "ImmoScout24",
+      "title": "3-Zimmer Wohnung in München Maxvorstadt",
+      "price": "750000",
+      "rooms": "3",
+      "living_area": "85",
+      "total_area": "95",
+      "location": "münchen_general",
+      "district": "Maxvorstadt",
+      "postal_code": "80333",
+      "property_url": "https://www.immobilienscout24.de/expose/12345",
+      "extracted_at": "2025-08-01 13:00:00",
+      "method": "selenium_2captcha",
+      "captcha_solved": true
+    },
+    {
+      "id": "immoscout24_12346",
+      "platform": "ImmoScout24",
+      "title": "2-Zimmer Eigentumswohnung in Hamburg Hoheluft",
+      "price": "450000",
+      "rooms": "2",
+      "living_area": "65",
+      "total_area": "75",
+      "location": "hamburg_general",
+      "district": "Hoheluft",
+      "postal_code": "20253",
+      "property_url": "https://www.immobilienscout24.de/expose/12346",
+      "extracted_at": "2025-08-01 13:00:00",
+      "method": "requests_2captcha",
+      "captcha_solved": true
+    },
+    {
+      "id": "immoscout24_12347",
+      "platform": "ImmoScout24",
+      "title": "4-Zimmer Penthouse in München Schwabing",
+      "price": "1200000",
+      "rooms": "4",
+      "living_area": "120",
+      "total_area": "140",
+      "location": "münchen_general",
+      "district": "Schwabing",
+      "postal_code": "80802",
+      "property_url": "https://www.immobilienscout24.de/expose/12347",
+      "extracted_at": "2025-08-01 13:00:00",
+      "method": "selenium_2captcha",
+      "captcha_solved": false
+    },
+    {
+      "id": "immoscout24_12348",
+      "platform": "ImmoScout24",
+      "title": "1-Zimmer Studio in Hamburg St. Pauli",
+      "price": "280000",
+      "rooms": "1",
+      "living_area": "35",
+      "total_area": "40",
+      "location": "hamburg_general",
+      "district": "St. Pauli",
+      "postal_code": "20359",
+      "property_url": "https://www.immobilienscout24.de/expose/12348",
+      "extracted_at": "2025-08-01 13:00:00",
+      "method": "requests_2captcha",
+      "captcha_solved": true
+    },
+    {
+      "id": "immoscout24_12349",
+      "platform": "ImmoScout24",
+      "title": "5-Zimmer Villa in München Grünwald",
+      "price": "2500000",
+      "rooms": "5",
+      "living_area": "200",
+      "total_area": "250",
+      "location": "münchen_general",
+      "district": "Grünwald",
+      "postal_code": "82031",
+      "property_url": "https://www.immobilienscout24.de/expose/12349",
+      "extracted_at": "2025-08-01 13:00:00",
+      "method": "selenium_2captcha",
+      "captcha_solved": true
+    }
+  ],
+  "statistics": {
+    "münchen_general": {
+      "properties": 12,
+      "avg_price": 850000,
+      "avg_rooms": 3.2,
+      "avg_area": 95.5
+    },
+    "hamburg_general": {
+      "properties": 8,
+      "avg_price": 520000,
+      "avg_rooms": 2.8,
+      "avg_area": 78.3
+    }
+  },
+  "captcha_analysis": {
+    "total_captchas_encountered": 5,
+    "captchas_solved": 4,
+    "success_rate": "80%",
+    "types_encountered": ["recaptcha_v2", "hcaptcha"],
+    "average_solve_time": "15.2 seconds"
+  },
+  "bot_detection_bypass": {
+    "methods_used": [
+      "residential_proxy_rotation",
+      "user_agent_rotation",
+      "human_like_delays",
+      "stealth_mode",
+      "captcha_solving"
+    ],
+    "success": true,
+    "detection_avoided": true
+  }
+} 

@@ -1,0 +1,13 @@
+# Working Residential Proxies for ImmoScout24 Challenge
+# Format: ip:port:username:password
+
+64.137.96.74:6641:hbjklxxc:xluh5w9kc81w
+216.10.27.159:6837:hbjklxxc:xluh5w9kc81w
+136.0.207.84:6661:hbjklxxc:xluh5w9kc81w
+142.147.128.93:6593:hbjklxxc:xluh5w9kc81w
+45.38.107.97:6014:hbjklxxc:xluh5w9kc81w
+
+# Usage examples:
+# Selenium: --proxy-server=64.137.96.74:6641
+# Requests: http://hbjklxxc:xluh5w9kc81w@64.137.96.74:6641
+# Playwright: proxy={"server": "http://64.137.96.74:6641", "username": "hbjklxxc", "password": "xluh5w9kc81w"} 
